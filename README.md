@@ -51,11 +51,8 @@
 - 大模型：豆包 2.0 Pro，负责字段提取、判断、追问、礼物整理、推荐生成
 - 数据存储：`user_preference`（用户偏好表）、`gift_library`（礼物库）
 - 组件：数据查询、条件选择器、联网搜索插件、数据新增/更新、变量聚合
-
-
-
-
-# 铜绿假单胞菌耐药助手（Gift Choose Agent）[点击此处查看：地产销售接待质检助手](https://lite.trae.cn/store/agent/7720825711606661154?bot_id=true)
+\
+# 地产销售接待质检助手（Real Estate Sales Reception QC Agent）[点击此处查看：地产销售接待质检助手](https://lite.trae.cn/store/agent/7720825711606661154?bot_id=true)
 > 基于大模型搭建的智能礼物推荐智能体，主要通过工作流自动收集用户送礼需求，结合偏好库与礼物库或进行联网搜索完成个性化推荐。
 
 ## 项目功能简介
