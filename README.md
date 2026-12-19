@@ -1,7 +1,8 @@
 # portfolio
 [礼物专家](https://lite.trae.cn/store/agent/7720238336170623012?bot_id=true)
 
-![作品图]("D:\Gift_choose_workflow.png")
+![流程图](./Gift_choose_workflow.png)
+
 
 
 
