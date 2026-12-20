@@ -1,4 +1,3 @@
-[点击此处查看：铜绿假单胞菌耐药助手](https://lite.trae.cn/store/agent/7720604846784741427?bot_id=true)
 # 铜绿假单胞菌耐药助手（Gift Choose Agent）[点击此处查看：铜绿假单胞菌耐药助手](https://lite.trae.cn/store/agent/7720604846784741427?bot_id=true)
 > 基于大模型搭建的智能礼物推荐智能体，主要通过工作流自动收集用户送礼需求，结合偏好库与礼物库或进行联网搜索完成个性化推荐。
 
