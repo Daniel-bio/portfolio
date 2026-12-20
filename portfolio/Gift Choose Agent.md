@@ -1,5 +1,3 @@
-# portfolio
-
 # 礼物专家（Gift Choose Agent） [点击此处查看：礼物专家](https://lite.trae.cn/store/agent/7720238336170623012?bot_id=true)
 > 基于大模型搭建的智能礼物推荐智能体，主要通过工作流自动收集用户送礼需求，结合偏好库与礼物库或进行联网搜索完成个性化推荐。
 
